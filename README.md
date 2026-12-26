@@ -2,6 +2,8 @@
 
 Неофициальный плеер для Яндекс Музыки на Windows: стекло, лёд и эффекты в такт песне.
 
+[![Версия](https://img.shields.io/github/v/release/Quaaazi/frosto?label=%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F&color=dfa32b)](https://github.com/Quaaazi/frosto/releases/latest) [![Скачиваний](https://img.shields.io/github/downloads/Quaaazi/frosto/Frosto-Setup.exe?displayAssetName=false&label=%D1%81%D0%BA%D0%B0%D1%87%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D0%B9&color=dfa32b)](https://github.com/Quaaazi/frosto/releases/latest) ![Windows 10 | 11](https://img.shields.io/badge/Windows-10%20%7C%2011-3a4a5e)
+
 ![Главный экран Frosto](screens/main.jpg)
 
 ## [Скачать Frosto](https://github.com/Quaaazi/frosto/releases/latest/download/Frosto-Setup.exe)
@@ -29,7 +31,7 @@
 
 ## Что нужно
 
-- Windows 11. На Windows 10 плеер пока не проверялся
+- Windows 10 или 11
 - Свой аккаунт Яндекса. Для полных песен нужна подписка Яндекс Плюс
 
 ## Важно
