@@ -2,7 +2,7 @@
 
 Неофициальный плеер для Яндекс Музыки на Windows: стекло, лёд и эффекты в такт песне.
 
-[![Версия](https://img.shields.io/github/v/release/Quaaazi/frosto?label=%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F&color=dfa32b)](https://github.com/Quaaazi/frosto/releases/latest) [![Скачиваний](https://img.shields.io/github/downloads/Quaaazi/frosto/Frosto-Setup.exe?displayAssetName=false&label=%D1%81%D0%BA%D0%B0%D1%87%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D0%B9&color=dfa32b)](https://github.com/Quaaazi/frosto/releases/latest) ![Windows 10 | 11](https://img.shields.io/badge/Windows-10%20%7C%2011-3a4a5e)
+[![Версия](https://img.shields.io/github/v/release/Quaaazi/frosto?label=%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F&color=dfa32b)](https://github.com/Quaaazi/frosto/releases/latest) [![Скачиваний](https://img.shields.io/github/downloads/Quaaazi/frosto/Frosto-Setup.exe?displayAssetName=false&label=%D1%81%D0%BA%D0%B0%D1%87%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D0%B9&color=dfa32b)](https://github.com/Quaaazi/frosto/releases/latest) ![Windows 10 | 11](https://img.shields.io/badge/Windows-10%20%7C%2011-3a4a5e) [![Telegram](https://img.shields.io/badge/Telegram-%40frostomusic-2aabee)](https://t.me/frostomusic)
 
 ![Главный экран Frosto](screens/main.jpg)
 
@@ -28,6 +28,10 @@
 - Мини-плеер на панели задач, медиаклавиши, таймер сна, эквалайзер
 - Игровой режим: пока идёт игра, эффекты не нагружают видеокарту
 - Новогоднее оформление со снегом и гирляндой
+
+## Новости
+
+Обновления и новые фишки выходят в Telegram: [t.me/frostomusic](https://t.me/frostomusic)
 
 ## Что нужно
 
